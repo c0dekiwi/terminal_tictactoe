@@ -1,6 +1,6 @@
 # Terminal TicTacToe
 
-### A TicTacToe game int the terminal emulator
+### A TicTacToe game in the terminal emulator
 
 # How to play
 
